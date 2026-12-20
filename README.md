@@ -9,9 +9,9 @@ Criado o documento "dados_confidenciais" com o visual studio dentro da pasta mal
 Vieira Filho
 Cibersegurança Santander DIO_2026
 "
-No kali com o visual studio code aberto criado um novo arquivo na pasta "malware" com o nome "ransomware.py",salvando o arquivo e inserindo dentro do mesmo a biblioteca de criptografia .
+No kali com o visual studio code aberto criado um novo arquivo na pasta "malware" com o nome "ransowmare.py",salvando o arquivo e inserindo dentro do mesmo a biblioteca de criptografia .
 Inserido o codigo no terminal do visual studio code do arquivo "ransomware.py"
-Codigo 
+Codigo do ransomware 
 "from cryptography.fernet import Fernet
 import os
 
@@ -65,4 +65,6 @@ def main ():
     if __name__=="__main":
       main()
       "
-      
+
+
+      ao rodar o comando "python .\ransomware.py" no terminal do visual studio code
