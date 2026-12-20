@@ -5,9 +5,10 @@ Criando ambiente, implementando keylogger e Ransomware detectar, mitigar e nos p
 Criado a pasta "malware" na maquina kali com o visual studio code
 Criado a pasta Test_files dentro da pasta Malware com o visual studio code.
 Criado o documento "senhas.txt" com o visual studio dentro da pasta malware com as informações "senha1: DIO_2025@hackers!#"
-Criado o documento "dados_confidenciais" com o visual studio dentro da pasta malware com as informaçções "akmslçdasmdmaçlsmdça
-kajskdjadkjas~çjkdãsd
-kjasdklandljaskdjkaçjd"
+Criado o documento "dados_confidenciais" com o visual studio dentro da pasta malware com as informaçções "José Antonio
+Vieira Filho
+Cibersegurança Santander DIO_2026
+"
 No kali com o visual studio code aberto criado um novo arquivo na pasta "malware" com o nome "ransomware.py",salvando o arquivo e inserindo dentro do mesmo a biblioteca de criptografia .
 Inserido o codigo no terminal do visual studio code do arquivo "ransomware.py"
 Codigo 
