@@ -250,7 +250,11 @@ python3 Keylogger.pyw
 " o arquivo roda furtivamente sem exibição em janelas, pesquisado na internet e as teclas foram gravadas no arquivo de "log"
 
 #Envio do log por e-amil
-criado o email pra teste de  e-mail"demokeylogger2026@gmail.com"
-criado outro e-mail "demokeylogger2027@gmail.com"
-ativado a configuração de segurança 2 etapas em ambos e-mails
+criado  e-mail "demokeylogger2027@gmail.com"
+ativado a configuração de segurança 2 etapas no e-mail.
+acessado o site "https://myaccount.google.com/apppasswords"
+criado o app name na pagina "keylogger"
+Criado a senha do app no site google.
+No terminal do visual studeo code rodar o comando "source venv/bin/activate"
+No visual studeo code aberto novo arquivo com o nome "keylogger_email.py"
 
