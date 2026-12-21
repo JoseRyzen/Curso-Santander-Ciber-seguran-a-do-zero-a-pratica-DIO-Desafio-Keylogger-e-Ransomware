@@ -155,3 +155,43 @@ if __name__ == "__main__":
     main()  "
 no terminal do visual studio code rodado o comando "python3 descriptografar.py"
 Resultados arquivos descriptografados
+ #Ransonware detectar,mitigar e proteger.
+ 
+1. Prevenção e Proteção (Reduzindo a superfície de ataque)
+
+O objetivo principal é impedir que o invasor consiga acesso inicial ou privilégios administrativos.
+• Backups 3-2-1-1-0: Mantenha 3 cópias dos dados, em 2 mídias diferentes, com 1 fora do local (nuvem/offsite), 1 cópia imutável ou offline (air-gapped) que não possa ser alterada ou apagada nem por contas administrativas, e 0 erros verificados em testes periódicos de restauração.
+• Autenticação Multifator (MFA): Aplique MFA resistente a phishing em todos os acessos remotos (VPNs, RDP), e-mails e contas com privilégios elevados.
+• Gestão de Vulnerabilidades e Patches: Atualize imediatamente sistemas operacionais, firewalls, VPNs e servidores expostos à internet, pois falhas conhecidas são as portas de entrada mais exploradas.
+• Princípio do Menor Privilégio: Restrinja permissões de administrador local nos computadores dos usuários e segmente a rede (VLANs) para evitar que uma máquina infectada alcance servidores críticos.
+• Filtragem de E-mail e Navegação: Bloqueie anexos executáveis, macros do Office vindas da internet e domínios recém-criados ou suspeitos.
+
+2. Detecção Precoce (Identificando o ataque antes da criptografia)
+
+Os ataques modernos raramente criptografam arquivos no primeiro minuto; eles passam dias ou semanas mapeando a rede e roubando dados.
+• Soluções EDR / XDR: Substitua antivírus tradicionais por ferramentas de Endpoint Detection and Response (EDR), que monitoram comportamentos anômalos em vez de depender apenas de assinaturas de arquivos.
+• Sinais de Reconhecimento e Movimentação Lateral: Monitore o uso incomum de ferramentas legítimas do próprio sistema (Living off the Land), como PowerShell, PsExec, WMI e varreduras internas de rede (ex: BloodHound, Angry IP Scanner).
+• Tentativas de Sabotagem de Recuperação: Crie alertas de alta prioridade para comandos que tentam apagar cópias de sombra do Windows (vssadmin delete shadows), desativar o Windows Defender ou parar serviços de banco de dados e backup.
+• Exfiltração Anômala de Dados: Observe picos incomuns de tráfego de saída (upload) para serviços de armazenamento em nuvem desconhecidos ou servidores externos, indicando dupla extorsão.
+• Arquivos Isca (Canary Files): Espalhe pastas ocultas com arquivos falsos em compartilhamentos de rede; qualquer alteração neles dispara um alerta imediato de atividade de criptografia.
+
+3. Mitigação e Resposta a Incidentes (Contendo os danos)
+
+Quando o ataque já está em andamento, a velocidade de isolamento define o tamanho do prejuízo.
+
+Fase	Ação Prática	Objetivo
+Contenção Imediata	Desconecte os dispositivos afetados da rede (cabo e Wi-Fi) ou use o isolamento via EDR. Não desligue os computadores, pois evidências na memória RAM são perdidas.	Interromper a propagação para outros servidores e compartilhamentos.
+Bloqueio de Credenciais	Desative contas comprometidas, revogue tokens de sessão ativos e force a redefinição de senhas críticas (como krbtgt no Active Directory).	Impedir que o atacante volte a entrar ou escale privilégios.
+Preservação e Análise	Identifique o vetor de entrada, a variante do ransomware (via sites como ID Ransomware ou No More Ransom) e colete logs.	Garantir que a brecha original seja fechada antes de religar o ambiente.
+Erradicação e Recuperação	Formate os sistemas comprometidos a partir de imagens limpas e restaure os dados usando os backups imutáveis validados.	Retomar a operação sem risco de reinfecção por backdoors ocultos.
+
+# Desafio Keylogger
+Criado a pasta "KEYLOGGER"
+Com visual studio code aberto terminal no visual studio code aberto
+Rodar o comando "cd ~/KEYLOGGER
+python3 -m venv venv
+source venv/bin/activate
+pip install pynput" no temimal pra instalação.
+Instalação concluida com sucesso.
+apos a instalação aberto um novo arquivo de text.
+
