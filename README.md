@@ -412,3 +412,5 @@ Em ambientes de alta segurança: considerar soluções de criptografia de teclad
 Camada de conscientização
 
 Keyloggers são frequentemente instalados através de engenharia social (phishing, anexos maliciosos) ou acesso físico (alguém que você conhece instala secretamente). Manter bons hábitos de senha e controle de acesso físico ao dispositivo são igualmente importantes.
+
+OBS:Ai esta a imagens do codigo e o codigo/arquivo do keylogger furtivamente rodando em segundo plano e envio de log por e-mail, não coloquei o log do envio do e-email e dos prints do e-mail por proteção,segurança e privacidade, mas estão ai e funcionais.
